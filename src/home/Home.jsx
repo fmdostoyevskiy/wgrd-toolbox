@@ -15,6 +15,7 @@ const MODULES = [
   { id: '06', name: 'DECKS',        desc: 'COMMUNITY ROSTER', tag: 'EXTERNAL', href: 'decks/'       },
   { id: '07', name: 'ACCURACY',     desc: 'HIT CHANCE CALC',  tag: 'EXTERNAL', href: 'accuracy/'    },
   { id: '08', name: 'COMBAT',       desc: 'DAMAGE OVER TIME', tag: 'BETA',     href: 'combat/'      },
+  { id: '09', name: 'CRITS',        desc: 'CRITICAL HIT CALC', tag: 'EXTERNAL', href: 'crits/'       },
 ];
 
 export function Home() {

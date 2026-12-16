@@ -100,7 +100,7 @@ export function SquarePicker({ label, cells, value, onChange, width = 46, s }) {
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
       <div style={groupLabel(s)}>{label}</div>
-      <div role="group" aria-label={label} style={{ display: 'flex', gap: 6 }}>
+      <div role="group" aria-label={label} style={{ display: 'flex', flexWrap: 'wrap', gap: 6 }}>
         {cells.map(cell => {
           const c = cell.color ?? s.accent;
           const pickable = cell.pickable !== false;

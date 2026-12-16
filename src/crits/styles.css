@@ -1,0 +1,25 @@
+/* Crit effect table: one grid row per d10 range. Narrow screens stack the
+   crit over its numbers, each number labelled from data-label. */
+.crit-row {
+  display: grid;
+  grid-template-columns: 118px minmax(0, 1fr) 64px 84px 84px 96px;
+  gap: 14px;
+  align-items: center;
+}
+
+@media (max-width: 700px) {
+  .crit-head { display: none; }
+  .crit-row { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px 10px; }
+  .crit-row > .crit-d10, .crit-row > .crit-name { grid-column: 1 / -1; }
+  .crit-row > .crit-d10 { flex-direction: row !important; align-items: center; gap: 10px !important; }
+  .crit-row > .crit-num { text-align: left !important; }
+  .crit-row > .crit-num::before {
+    content: attr(data-label);
+    display: block;
+    font-size: 9px;
+    font-weight: 400;
+    letter-spacing: 0.14em;
+    color: var(--v2t-dim);
+    margin-bottom: 2px;
+  }
+}

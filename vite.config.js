@@ -25,6 +25,7 @@ export default defineConfig({
         optics:      path.resolve(__dirname, 'optics/index.html'),
         accuracy:    path.resolve(__dirname, 'accuracy/index.html'),
         combat:      path.resolve(__dirname, 'combat/index.html'),
+        crits:       path.resolve(__dirname, 'crits/index.html'),
       },
     },
   },

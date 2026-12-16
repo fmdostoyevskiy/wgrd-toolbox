@@ -82,3 +82,6 @@ A tool to calculate a unit's accuracy, given range, morale, and veterancy.
 <img width="1213" height="1100" alt="image" src="https://github.com/user-attachments/assets/668a859f-cf79-45fd-94d9-9a19103acc2d" />
 
 A tool to approximate how well two units would do well against each other in head-to-head combat. Please note: the tool is not fully finished, and may not be 100% accurate as of yet.
+
+## [Crit Calculator](https://fmdostoyevskiy.github.io/wgrd-toolbox/crits/)
+A tool to look up critical hits: given the shot's hit chance, the shooter's veterancy, and the target's type and the side hit, it lists every crit the target can suffer with its chance per hit and per shot fired.
